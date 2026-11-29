@@ -10,7 +10,7 @@ Built from 2,749 Immunefi reports, 681 DeFiHack reproductions, and real hunts.
 [![Immunefi](https://img.shields.io/badge/Immunefi%20reports-2%2C749-orange)]()
 [![DeFiHackLabs](https://img.shields.io/badge/DeFiHack%20reproductions-681-red)]()
 
-Built and maintained by **AwareXone** - [Website](https://awarexone.com) · [X](https://x.com/awarexone) · [GitHub](https://github.com/Awarexone)
+Built and maintained by **AwareXone** - [Website](https://awarexone.com) · [GitHub](https://github.com/Awarexone)
 
 </div>
 
